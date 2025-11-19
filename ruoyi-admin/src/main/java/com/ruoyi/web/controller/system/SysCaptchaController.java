@@ -71,7 +71,7 @@ public class SysCaptchaController extends BaseController
         }
         catch (Exception e)
         {
-            e.printStackTrace();
+            logger.error("获取验证码图片失败", e);
         }
         finally
         {
@@ -84,7 +84,7 @@ public class SysCaptchaController extends BaseController
             }
             catch (IOException e)
             {
-                e.printStackTrace();
+                logger.error("关闭验证码输出流失败", e);
             }
         }
         return null;
